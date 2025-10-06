@@ -1,0 +1,24 @@
+:root {
+	--color-1: oklch(70% 0.5 340);
+	--color-2: oklch(90% 0.5 200);
+}
+
+body {
+	min-height: 100vh;
+	background: linear-gradient(-45deg, var(--color-1), var(--color-2));
+	background-size: 500% 500%;
+	animation: bg 3s ease infinite reverse;
+  overflow: hidden;
+}
+
+@keyframes bg {
+	0% {
+		background-position: 0 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0 50%;
+	}
+}
